@@ -18,7 +18,7 @@ Each layer of the application will be presented on a page with the following sec
 
 # 3. High technical description 
 
-![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainpage-HighLevelContsent.png)
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainpage-HighLevelContent.png)
 
 ## 3.1. [ UI layer](https://github.com/lacherp/space-data-e4-doc/wiki/5-ui-layer)
 
