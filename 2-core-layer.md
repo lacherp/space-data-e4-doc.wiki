@@ -13,7 +13,7 @@
 
 ## 2. Core layer plugins descriptions
 
-[Plugins dependicies](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-CoreLayer-content1.png)
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-CoreLayer-content1.png)
 
 
 ## 3. Sequences diagrams
