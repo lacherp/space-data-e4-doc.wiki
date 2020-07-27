@@ -12,8 +12,6 @@ Each layer of the application will be presented on a page with the following sec
 - [x] The role of the layer 
 - [x] The technical components that will be used
 - [x] Sequence diagram for representing the operation of this layer 
-- [x] Schema presenting the main plugins that will be developed
-- [x] The functional description of these plug-ins
 - [x] Some examples of implementation for a better understanding of mechanisms
 
 # 3. High technical description 
