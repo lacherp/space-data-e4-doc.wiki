@@ -56,10 +56,9 @@ In the future, a spy plugin could be implemented to trace commands.
 
 *   ### com.tas.space.data.e4.core.model : 
 
-
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/spdcommandDiagram.png)
 
-![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/appcommandDiagram.png)
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/appcommandDiagram1.png)
 
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mappingDiagram.png)
 
