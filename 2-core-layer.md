@@ -25,7 +25,7 @@ The domain layer will be mainly composed of emf plug-in modelling the commands o
 
 ## 2. Core layer plugins descriptions
 
-![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-CoreLayer-content1.png)
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-Corelayer-content1.png)
 
 *   ### com.tas.space.data.e4.core.api : 
 
