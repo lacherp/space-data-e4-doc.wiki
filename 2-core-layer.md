@@ -75,12 +75,10 @@ In the future, a spy plugin could be implemented to trace commands.
 ## 3. Sequences diagrams
 In this section will discover the different operating sequences of the core layer.
 
-Core layer initialization
-![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-SequanceCorelayer-initialization.png)
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-SequanceCorelayer-initialization1.png)
 
 
-Core layer command sending
-
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-SequanceCorelayer-sendcommand.png)
 
 ## 4. How to
 In this section we will see how to design a command in the space-data application and it will be child's play.
