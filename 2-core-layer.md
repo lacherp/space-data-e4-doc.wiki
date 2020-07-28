@@ -63,18 +63,23 @@ In the future, a spy plugin could be implemented to trace commands.
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mappingDiagram1.png)
 
 *   ### com.tas.space.data.e4.core.command : 
-In this plug-in, a CommandRegistry addon will allow to store all the commands defined in the space data application with the mapping of module commands. The command sending service will also be implemented in this plugin.
+     this plug-in, a CommandRegistry addon will allow to store all the commands defined in the space data application with the mapping of module commands. The command sending service will also be implemented in this plugin.
 
 *   ### com.tas.space.data.e4.core.orchestrator : 
-This plug-in, will consist of different services:
-*   An addon for loading ui commands and modules commands throught the eclipse application model and the command mapping model.
-*   A module infrastructure loading service
-*   A command routing service:
+    This plug-in, will consist of different services:
+    *   An addon for loading ui commands and modules commands throught the eclipse application model and the command mapping model.
+    *   A module infrastructure loading service
+    *   A command routing service:
 
 
 ## 3. Sequences diagrams
 In this section will discover the different operating sequences of the core layer.
 
+Core layer initialization
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-SequanceCorelayer-initialization.png)
+
+
+Core layer command sending
 
 
 ## 4. How to
