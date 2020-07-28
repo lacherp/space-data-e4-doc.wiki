@@ -60,6 +60,8 @@ In the future, a spy plugin could be implemented to trace commands.
 
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/appcommandDiagram3.png)
 
+This AppCommand is defined for any modules with mapping model
+
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mappingDiagram1.png)
 
 *   ### com.tas.space.data.e4.core.command : 
