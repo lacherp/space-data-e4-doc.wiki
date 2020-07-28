@@ -16,9 +16,9 @@ Interface layer will be composed of plugins exposing service interfaces necessar
 Loose coupling in Eclipse is achieved partially through the mechanism of extensions and extension points. The simplest metaphor for describing extensions and extension points is electrical outlets. The outlet, or socket, is the extension point; the plug, or light bulb that connects to it, the extension. As with electric outlets, extension points come in a wide variety of shapes and sizes, and only the extensions that are designed for that particular extension point will fit.
 
 *  Domain layer:
+The domain layer will be mainly composed of emf plug-in modelling the commands of the spatial data application by extending the emf model of the eclipse framework. There will also be a plug-in to store  a commands registry  injected in the eclipse context.
 
-
-*   Infrastructure layer:
+*   application layer:
 
 
 
