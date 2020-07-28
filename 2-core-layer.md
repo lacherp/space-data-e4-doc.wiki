@@ -3,7 +3,7 @@
 # SUMMARY
 
 * [1. Role of the layer](#1-role-of-the-layer)
-* [2. Core layer plugins descriptions](#2-core-layer-plugins-descriptions)
+* [2. Core layer plug-ins descriptions](#2-core-layer-plug-ins-descriptions)
 * [3. Sequences diagrams](#3-sequences-diagrams)
 * [4. How to](#4-how-to)
 
@@ -19,19 +19,41 @@ Loose coupling in Eclipse is achieved partially through the mechanism of extensi
 The domain layer will be mainly composed of emf plug-in modelling the commands of the spatial data application by extending the emf model of the eclipse framework. There will also be a plug-in to store  a commands registry  injected in the eclipse context.
 
 *   application layer:
+The application layer will be the central core of the communication between the ui and module layers. It will mainly contain the plug-in allowing to start all the modules, receive commands from the ui layer and send them to the module layer services.
+In the future, a spy plugin could be implemented to trace commands.
 
 
 
-
-## 2. Core layer plugins descriptions
+## 2. Core layer plug-ins descriptions
 
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-Corelayer-content1.png)
 
 *   ### com.tas.space.data.e4.core.api : 
+    This plug-in will expose the command sending service interface from the ui layer as well as the internal service interfaces implemented by the com.tas.space.data.core.orchestrator plug-in. 
 
 *   ### com.tas.space.data.e4.core.annotation : 
+    This plug-in will allow to declare in the module, the entry point of the infrastructure, to allow its initialization.
+    ```java
+        @Documented
+        @Retention(RUNTIME)
+        @Target(METHOD)
+        public @interface InitInfra
+        {
+            String name() default "";
+
+            String entry() default "mainInfra";
+        }
+    ```
+    This @InfraMain annotation will allow us to launch the initialization of the module's infrastructure.The declaration of the infrastructure class will be done through the eclipse extensions mechanism.
 
 *   ### com.tas.space.data.e4.core.extension : 
+    This plug-in will allow the module to declare the class including the initialization entry point as follows
+    that the declaration of the services supported by the module and the command listening points .
+    Note: Command listening points will be defined by the name of the service method to invoke. 
+    
+  ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-Corelayer-content2.png)
+
+
 
 *   ### com.tas.space.data.e4.core.model : 
 
@@ -42,8 +64,10 @@ The domain layer will be mainly composed of emf plug-in modelling the commands o
 ## 3. Sequences diagrams
 In this section will discover the different operating sequences of the core layer.
 
-## 4. How to
 
+
+## 4. How to
+In this section we will see how to design a command in the space-data application and it will be child's play.
 
 
 
