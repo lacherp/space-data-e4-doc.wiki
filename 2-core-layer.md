@@ -32,7 +32,7 @@ In the future, a spy plugin could be implemented to trace commands.
     This plug-in will expose the command sending service interface from the ui layer as well as the internal service interfaces implemented by the com.tas.space.data.core.orchestrator plug-in. 
 
 *   ### com.tas.space.data.e4.core.annotation : 
-    This plug-in will allow to declare in the module, the entry point of the infrastructure, to allow its initialization.
+    This plug-in will allow the module to define the entry point of the infrastructure, to allow its initialization.
     ```java
         @Documented
         @Retention(RUNTIME)
@@ -44,10 +44,10 @@ In the future, a spy plugin could be implemented to trace commands.
             String entry() default "mainInfra";
         }
     ```
-    This @InfraMain annotation will allow us to launch the initialization of the module's infrastructure.The declaration of the infrastructure class will be done through the eclipse extensions mechanism.
+    This @InfraMain annotation will therefore be used in the infrastructure class of the module. The declaration of the infrastructure class will be done by the eclipse extensions mechanism.
 
 *   ### com.tas.space.data.e4.core.extension : 
-    This plug-in will allow the module to contribute to the extension by entering the name of the class with its own initialization entry point.
+    This plug-in will allow the module to contribute to the extension by entering the name of the infrastructure class with its own initialization entry point.
     It will also allow the declaration of the services supported by the module and the command listening points .
     Note: The command listening points will be defined by the name of the service method to invoke. 
 
@@ -66,7 +66,10 @@ In the future, a spy plugin could be implemented to trace commands.
 In this plug-in, a CommandRegistry addon will allow to store all the commands defined in the space data application with the mapping of module commands. The command sending service will also be implemented in this plugin.
 
 *   ### com.tas.space.data.e4.core.orchestrator : 
-
+This plug-in, will consist of different services:
+*   An addon for loading ui commands and modules commands throught the eclipse application model and the command mapping model.
+*   A module infrastructure loading service
+*   A command routing service:
 
 
 ## 3. Sequences diagrams
