@@ -47,17 +47,24 @@ In the future, a spy plugin could be implemented to trace commands.
     This @InfraMain annotation will allow us to launch the initialization of the module's infrastructure.The declaration of the infrastructure class will be done through the eclipse extensions mechanism.
 
 *   ### com.tas.space.data.e4.core.extension : 
-    This plug-in will allow the module to declare the class including the initialization entry point as follows
-    that the declaration of the services supported by the module and the command listening points .
-    Note: Command listening points will be defined by the name of the service method to invoke. 
-    
-  ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-Corelayer-content2.png)
+    This plug-in will allow the module to contribute to the extension by entering the name of the class with its own initialization entry point.
+    It will also allow the declaration of the services supported by the module and the command listening points .
+    Note: The command listening points will be defined by the name of the service method to invoke. 
 
+  ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-Corelayer-content2.png)
 
 
 *   ### com.tas.space.data.e4.core.model : 
 
+
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/spdcommandDiagram.png)
+
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/appcommandDiagram.png)
+
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mappingDiagram.png)
+
 *   ### com.tas.space.data.e4.core.command : 
+
 
 *   ### com.tas.space.data.e4.core.orchestrator : 
 
