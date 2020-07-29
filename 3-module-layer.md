@@ -42,7 +42,7 @@ plug-in name : com.tas.space.data.module.user
         The application package will be composed of a class App that will be injected by the infrastructure and will listen to orders to be processed by its own services.
         The classes of services linked to the domain will also be implemented in this package or sub package. 
       
-        ```java
+```java
         public class UserAppImpl implements UserApp {
 
             
@@ -108,7 +108,7 @@ plug-in name : com.tas.space.data.module.user
             }
 
         }
-        ```
+```
 
 
 
