@@ -51,7 +51,10 @@ public class UserInfra
     logger.info("Initialize User Infra");
     
     try {
-         
+
+        // module configuration 
+        Configuration configuration = domainContext.get("Configuration")
+    
         // inject the domain Service Resource to the domainContext
         // Provisioning of the domain resource service for the UserApp class
         domainContext.set(DomainResouce.class,new DomainServiceResouce)
@@ -95,6 +98,7 @@ public DomainServiceResouce extends Resource {
 }
 
 ```
+NB: The module Configuration interface will be used to define the execution environment of the module, e.g. the path to the resource files of the emf model).
 
 
 *   com.tas.space.data.module.user.application
