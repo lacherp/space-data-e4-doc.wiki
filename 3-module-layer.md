@@ -16,7 +16,8 @@ The purpose here is not to specify the business domain, but simply to describe h
 
 ## 2. Module layer plug-in description
 All modules will be composed of a plug-in respecting the following naming rule: com.tas.space.data.module.[module name]
-### Plug-in package descrpition
+
+### Plug-in package description
 *   com.tas.space.data.module.[module name].domain :
 *   com.tas.space.data.module.[module name].application
 *   com.tas.space.data.module.[module name].infrastructure
@@ -26,13 +27,14 @@ In order to better understand the constitution of the plug-in module packages, w
  
 plug-in name : com.tas.space.data.module.user
     
-*   com.tas.space.data.module.user.domain :
-        The domain package will be made from an emf .ecore model
+* com.tas.space.data.module.user.domain:  
+The domain package will be made from an emf .ecore model
+
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-modulelayer-content.png)
 
 
-*   com.tas.space.data.module.user.infrasture
-    By convention, we will use as naming rule for the main class of the package: [Module name]Infra.class  
+* com.tas.space.data.module.user.infrasture:  
+By convention, we will use as naming rule for the main class of the package: [Module name]Infra.class  
 
 ```java
 public class UserInfra 
