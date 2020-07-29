@@ -187,7 +187,7 @@ The @MainInfra annotation will allow the orchestrator to initialize the module a
 How the module will be known to the orchestrator ?
 Simply due to the extension point defined in the plug-in com.tas.space.data.core.extension
 take a look at image below:
-
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-modulelayer-extensionpoint.png)
 
 
 ## 3. Sequences diagrams
