@@ -31,10 +31,70 @@ plug-in name : com.tas.space.data.module.user
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-modulelayer-content.png)
 
 
-
-
 *   com.tas.space.data.module.user.infrasture
+```java
+public class UserInfra 
+{
+  
+  /** store here all module services **/ 
+  List<Service> internalservices = new LinkedList<>();
 
+  /** store domain resource in cache **/ 
+  Map<String,Object> domainCache = new ...;
+
+  @InitInfra(entry="mainInfra" ,name="USER")
+  public boolean mainInfra(IEclipseContext domainContext)
+  {
+    // create infrastructure repository
+    ResourceSet rset= new ResourceSetImpl();
+    
+    logger.info("Initialize User Infra");
+    
+    try {
+         
+        // inject the domain Service Resource to the domainContext
+        // Provisioning of the domain resource service for the UserApp class
+        domainContext.set(DomainResouce.class,new DomainServiceResouce)
+
+
+        // Initialize app services ( zero or more than one services can be Injected)
+        AppApp service =(AppApp) ContextInjectionFactory.make(UserAppImpl.class, domainContext);
+        internalservices.add(service);
+ 
+
+        return true;
+    }catch(InjectionException e) {
+      logger.error(e);
+    }
+    return false;
+    
+  }
+  
+  @PreDestroy
+  public void dispose()
+  {
+    // release here all datas resource and uninject 
+    // all services here 
+      
+  }
+  
+}
+
+public DomainServiceResouce extends Resource {
+
+    public Resource loadDomain(){
+            ...
+            return resource.get...
+    }
+
+    public void saveDomain()
+    {
+        ...
+    }
+
+}
+
+```
 
 
 *   com.tas.space.data.module.user.application
@@ -50,7 +110,7 @@ plug-in name : com.tas.space.data.module.user
             IEclipseContext domainContext;
             
             @Inject
-            DomainResousceService rss:
+            DomainServiceService dss:
 
             @PostConstruct
             public void initApp()
@@ -62,23 +122,23 @@ plug-in name : com.tas.space.data.module.user
             
                 
                 // inject here in the domain resource from package infrastructure 
-                domainContext.set("DOMAIN_RS",rss.getResource())
+                domainContext.set("DOMAIN_RS",dss.getResource())
                 
                 // initialiaze userService with infra
                 domainContext.set(UserService.class,new UserServiceImpl());
                 
             }
             
-            // listen to the AppCommand /getUserByName
+            // listen to the AppCommand /getUserByName 
             @Inject
             @Optional
             @Named("/getUserByName")
-            public void getUserByName(AppCommand appCmd)
+            public void getUserByName(@Named("P_NAME") name)
             {
                 // get the service here
                 UserService us = domainContext.get(UserService.class);
                 // call the service method
-                User userData = us.getUser(ppCmd.sparameter("P_NAME"));
+                User userData = us.getUserByName(name);
                 //...do anything
                 
                 // set the command status....
@@ -92,7 +152,11 @@ plug-in name : com.tas.space.data.module.user
         
         }
          
-         
+        /**
+        *
+        * User Service class 
+        *
+        */ 
         public class UserServiceImpl implements UserService {
 
             @Inject
@@ -108,8 +172,10 @@ plug-in name : com.tas.space.data.module.user
             }
 
         }
+
+        public interface UserService extends Service{
+
+        }
 ```
-
-
 
 ## 3. Sequences diagrams
