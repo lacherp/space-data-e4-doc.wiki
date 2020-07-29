@@ -26,18 +26,18 @@ In order to better understand the constitution of the plug-in module packages, w
  
 plug-in name : com.tas.space.data.module.user
     
-    *   com.tas.space.data.module.user.domain :
+*   com.tas.space.data.module.user.domain :
         The domain package will be made from an emf .ecore model
 ![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-modulelayer-content.png)
 
 
 
 
-    *   com.tas.space.data.module.user.infrasture
+*   com.tas.space.data.module.user.infrasture
 
 
 
-    *   com.tas.space.data.module.user.application
+*   com.tas.space.data.module.user.application
     
         The application package will be composed of a class App that will be injected by the infrastructure and will listen to orders to be processed by its own services.
         The classes of services linked to the domain will also be implemented in this package or sub package. 
