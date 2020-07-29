@@ -2,10 +2,11 @@
 
 # SUMMARY
 
-* [1. Role of the layer](#1-role-of-the-layer)
-* [2. Module layer plug-in description](#2-module-layer-plug-in-description)
-* [3. Sequences diagrams](#3-sequences-diagrams)
-* [4. How to](#4-how-to)
+- [SUMMARY](#summary)
+  - [1. Role of the layer](#1-role-of-the-layer)
+  - [2. Module layer plug-in description](#2-module-layer-plug-in-description)
+    - [Plug-in package description](#plug-in-package-description)
+  - [3. Sequences diagrams](#3-sequences-diagrams)
 
 
 
@@ -193,3 +194,5 @@ take a look at image below:
 
 
 ## 3. Sequences diagrams
+![](https://github.com/lacherp/space-data-e4-doc/wiki/resources/mainPageDiagram-SequenceModulelayer-initialization.png)
+
