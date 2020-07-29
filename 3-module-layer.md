@@ -32,6 +32,8 @@ plug-in name : com.tas.space.data.module.user
 
 
 *   com.tas.space.data.module.user.infrasture
+    By convention, we will use as naming rule for the main class of the package: [Module name]Infra.class  
+
 ```java
 public class UserInfra 
 {
@@ -99,13 +101,14 @@ public DomainServiceResouce extends Resource {
 
 ```
 NB: The module Configuration interface will be used to define the execution environment of the module, e.g. the path to the resource files of the emf model).
-
+The @MainInfra annotation will allow the orchestrator to initialize the module after injection of the UserInfra class.
 
 *   com.tas.space.data.module.user.application
     
     The application package will be composed of a class App that will be injected by the infrastructure and will listen to orders to be processed by its own services.
     The classes of services linked to the domain will also be implemented in this package or sub package. 
-      
+    By convention, we will use as naming rule for the main class of the package: [Module name]AppImpl.class  
+
 ```java
         public class UserAppImpl implements UserApp {
 
@@ -151,7 +154,6 @@ NB: The module Configuration interface will be used to define the execution envi
                 // set the command response
                 appCmd.getCommandResponse().set(userData);
                 
-                
             }
         
         }
@@ -181,5 +183,11 @@ NB: The module Configuration interface will be used to define the execution envi
 
         }
 ```
+
+How the module will be known to the orchestrator ?
+Simply due to the extension point defined in the plug-in com.tas.space.data.core.extension
+take a look at image below:
+
+
 
 ## 3. Sequences diagrams
