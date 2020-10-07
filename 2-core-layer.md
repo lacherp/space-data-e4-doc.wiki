@@ -9,7 +9,6 @@
 
 
 ## 1. Role of the layer
-The core layer will be based on the eclipse application model for the definition of commands and the injection dependency mechanism for the transport of business data.
 The core layer will be based on the eclipse application model for the definition of commands and the injection dependency mechanism for the transport of business data. This layer will also be divided into 3 layers as shown in the plugin dependency diagram below.
 *  Interface layer :
 Interface layer will be composed of plugins exposing service interfaces necessary to the functioning of the ui layer or will expose eclipse extensions to allow the module layer to contribute to it. In eclipse, a basic rule for building modular software systems is to avoid tight coupling between components. If components are tightly integrated, it becomes difficult to assemble the pieces into different configurations or to replace a component with a different implementation without causing a ripple of changes across the system.
